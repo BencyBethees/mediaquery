@@ -1,0 +1,104 @@
+*{
+   margin: 0%;
+   padding: 0%;
+   text-align: center;
+}
+body{
+     font-family: "Karla", sans-serif;
+     
+        /* overflow-x: hidden;  horizondally ulla scroll bar ine hide akkan ahnnu  */
+       background-color: antiquewhite;
+}
+.main{
+    /* font-size: 50px; */
+     /* background-color: aquamarine;  */
+     color: green;
+}
+.main h1{
+    background-color: aquamarine; 
+}
+.sub{
+    font-weight: 600;
+}
+.mm{
+    color: green; font-weight: 600;
+}
+.oo{
+    color: blue;
+    font-weight: 600;
+    /* font-size: 60px; */
+}
+.pp{
+    color: blue;
+    font-weight: 600;
+}
+.bb{
+    color: crimson;
+    font-weight: 600;
+ }
+ /*
+p{
+    font-size: 30px;
+}
+ol{
+   font-size: 30px; 
+} */
+/* .pic{
+    display: flex;
+    justify-content: space-between;
+} */
+.img-container img{
+    width: 90px;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+
+
+
+@media  screen and (max-width:600px)  {
+    /* mobile phone */
+    body{
+        background-color:rgb(219, 152, 163);
+    }
+    h1{
+        color:rgb(101, 50, 145);
+        font-size: 12px;
+    }
+    .container{
+        flex-direction: column;
+    }
+}
+@media screen and (min-width:600px){
+    /* 600 and above */
+    body{
+        background-color:lightgreen;
+    }
+}
+@media screen and (min-width:600px) and (max-width:768px) {
+    /* tablet */
+    h1{
+        font-size: 16px;
+    }
+    .img-container{
+        width: 50%;
+    }
+    .container{
+        /* img ine align cheyyan ethu screen ill akkiyallm ath nere kaanan */
+        flex-direction: column; 
+    }
+}
+@media  screen and (min-width:768px)  {
+    /* laptop */
+    h1{
+       color:lightgrey;
+       font-size: 20px;
+    }
+    .box{
+        width: 25%;
+    }
+    
+}
